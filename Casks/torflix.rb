@@ -1,9 +1,9 @@
 cask "torflix" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.34.2"
-  sha256 arm:   "635b2f50d9b35a3e65f4384778544e4ee9b16b49b905e2bad9a4989b9d56d522",
-         intel: "7ecceb1ec4cf11550b1799bd00bff2aef6a5b98626d90013f6d3731737bd0944"
+  version "0.35.0"
+  sha256 arm:   "aea67296ea6a85164bd6690ced23e8d6159253037e879b59dbb00a221390245c",
+         intel: "8f80c50c78807ab7a2052b80edecd675f96f58fb0a2150937ab0dff7d2afea4a"
 
   url "https://github.com/gary23w/torflix/releases/download/v#{version}/Torflix-#{version}-mac-#{arch}.dmg"
   name "Torflix"
